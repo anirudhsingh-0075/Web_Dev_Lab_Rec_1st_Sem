@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anirudh Singh - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Anirudh<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">Dark Mode</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <img src="My.jpeg" alt="Photo of Anirudh Singh" class="profile-pic">
+                <h1>Anirudh Singh</h1>
+                <p class="subtitle">B.Tech Computer Science Student &amp; Aspiring Game Developer</p>
+                <div class="hero-buttons">
+                    <button id="hi-btn" class="btn primary-btn">Say Hi</button>
+                    <a href="#projects" class="btn secondary-btn">View Projects</a>
+                </div>
+                <div id="bio-popup" class="bio-box hidden">
+                    <p>
+                        Hi there! I'm Anirudh Singh, a B.Tech Computer Science student at Rungta International Skills University
+                        in Chhattisgarh. Originally from Patna, Bihar, I aspire to become a game developer. Outside of coding,
+                        I love art and crafts, electronics, soldering, watching movies, and playing movie-based games.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="card">
+                    <p>
+                        I am a B.Tech Computer Science student studying at Rungta International Skills University in Chhattisgarh.
+                        Born and raised in Patna, Bihar, I enjoy building things—whether it is writing code on a screen,
+                        soldering electronic circuits, or working on art and craft projects. My goal is to combine my creativity
+                        and technical skills to become a game developer.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2>Education</h2>
+                <div class="timeline">
+                    <div class="card timeline-item">
+                        <h3>B.Tech in Computer Science</h3>
+                        <p class="meta">Rungta International Skills University, Chhattisgarh • Currently Pursuing</p>
+                    </div>
+                    <div class="card timeline-item">
+                        <h3>12th Grade</h3>
+                        <p class="meta">Completed in 2025</p>
+                    </div>
+                    <div class="card timeline-item">
+                        <h3>10th Grade</h3>
+                        <p class="meta">Completed in 2023</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="card skill-card">
+                        <h3>Coding</h3>
+                        <p>HTML, CSS, JavaScript, and building foundational web projects.</p>
+                    </div>
+                    <div class="card skill-card">
+                        <h3>Soldering &amp; Electronics</h3>
+                        <p>Hands-on tinkering with circuits, components, and soldering.</p>
+                    </div>
+                    <div class="card skill-card">
+                        <h3>Art &amp; Crafts</h3>
+                        <p>Creative design, visual thinking, and hands-on crafting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="projects-grid">
+                    <div class="card project-card">
+                        <span class="tag">HTML</span>
+                        <h3>Personal Introduction Page</h3>
+                        <p>A clean introduction webpage featuring my profile photo, education history, hobbies, and social links.</p>
+                    </div>
+                    <div class="card project-card">
+                        <span class="tag">HTML Forms &amp; Tables</span>
+                        <h3>Student Registration Form</h3>
+                        <p>An interactive registration form with input validation, radio buttons, dropdowns, and a styled student records table.</p>
+                    </div>
+                    <div class="card project-card">
+                        <span class="tag">HTML &amp; CSS</span>
+                        <h3>My College Webpage</h3>
+                        <p>A university webpage with a navigation bar, hover effects, distinct fonts, and structured course cards.</p>
+                    </div>
+                    <div class="card project-card">
+                        <span class="tag">JavaScript</span>
+                        <h3>Simple Calculator</h3>
+                        <p>A functional calculator capable of addition, subtraction, multiplication, division, and error handling.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container contact-box">
+                <h2>Contact</h2>
+                <p>Feel free to connect with me or check out my code on GitHub and LinkedIn.</p>
+                <div class="social-links">
+                    <a href="https://github.com/anirudhsingh-0075" target="_blank" class="btn github-btn">GitHub Profile</a>
+                    <a href="https://www.linkedin.com/in/anirudh-singh-007456444/" target="_blank" class="btn linkedin-btn">LinkedIn Profile</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Anirudh Singh. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
